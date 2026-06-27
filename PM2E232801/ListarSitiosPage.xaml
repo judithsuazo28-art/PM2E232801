@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PM2E232801.ListarSitiosPage"
+             Title="Lista de Sitios">
+
+    <ListView x:Name="listaSitios" ItemSelected="OnSelectionChanged">
+        <ListView.ItemTemplate>
+            <DataTemplate>
+                <TextCell Text="{Binding Descripcion}" 
+                          Detail="{Binding Latitud, StringFormat='Lat: {0}'}" />
+            </DataTemplate>
+        </ListView.ItemTemplate>
+    </ListView>
+</ContentPage>
